@@ -44,8 +44,10 @@ This project draws strong inspiration from the pioneering work of **[NuclearQuad
 
 ```text
 Sid-FPV-timer/
+├── Gerbers/                 # Ready to order Gerber & drill archive (Sid_FPV_Timer.zip)
 ├── PCB/                     # KiCad hardware design files
-│   ├── production/          # Ready to order Gerber archives and SMT files
+│   ├── bom/                 # Interactive HTML BOM
+│   ├── production/          # SMT assembly BOM, Pick & Place, and netlist
 │   └── ...                  # Schematic sheets, board layout, and libraries
 ├── img/                     # 3D hardware renders & media assets
 ├── LICENSE                  # GNU AGPL-3.0
